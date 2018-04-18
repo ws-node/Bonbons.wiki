@@ -7,3 +7,5 @@ The core features are under development. Currently, the dependency injection sys
 **Other features are still developing.**
 
 [Update logs](https://github.com/ws-node/Bonbons/wiki/Updates)
+
+[README](https://github.com/ws-node/Bonbons/blob/master/README.md)
