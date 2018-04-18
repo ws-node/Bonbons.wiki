@@ -1,3 +1,8 @@
+### 1.0.5-beta 
+> 2017-04-18
+* introduce 5 decorators for form control(@FromBody/@FromForm/@FromURL/@RawBody/@TextBody)
+* Server is deprecated, please use alias "Bonbons" to replace it : "Bonbons.Create()......."
+
 ### 1.0.4-beta 
 > 2017-04-18
 * fix typings error
