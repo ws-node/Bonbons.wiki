@@ -1,3 +1,8 @@
+### 1.0.4-beta 
+> 2017-04-18
+* fix typings error
+* rebuild controller context
+
 ### 1.0.3-beta 
 > 2017-04-16
 * build context for constroller and wrap request/response
