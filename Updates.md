@@ -1,6 +1,11 @@
+### 1.0.7-beta 
+> 2017-04-19
+* now params, queryParams and form-object and be inject into method parameters list and access easily.
+* add [cerialize] package to use typed-static serialization for form-object and JsonResult
+
 ### 1.0.5-beta 
 > 2017-04-18
-* introduce 5 decorators for form control(@FromBody/@FromForm/@FromURL/@RawBody/@TextBody)
+* introduce 5 decorators for form control(@FromBody/@FromForm/@FormData/@RawBody/@TextBody)
 * Server is deprecated, please use alias "Bonbons" to replace it : "Bonbons.Create()......."
 
 ### 1.0.4-beta 
