@@ -32,8 +32,10 @@ export class PostModel {
 ```
 * Then use the TypedSerializer provided by the framework to achieve data conversion, and fine-grained field control.
 ```TYPESCRIPT
-const model:PostModel = TypedSerializer.FromJSON(`{"NAME_TEST":"aaa","MAX_TEST":123}`, PostModel);
+const model:PostModel = TypedSerializer.FromJSON(
+    `{"NAME_TEST":"aaa","MAX_TEST":123}`, PostModel);
 console.log(model.Name); // "aaa"
 console.log(model.MAX); // 123
-console.log(TypedSerializer.ToJSON(model)) // {"received_name":"aaa", "receivedMax":123}
+console.log(TypedSerializer.ToJSON(model)) 
+// {"received_name":"aaa", "receivedMax":123}
 ```
