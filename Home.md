@@ -9,3 +9,6 @@ The core features are under development. Currently, the dependency injection sys
 [Update logs](https://github.com/ws-node/Bonbons/wiki/Updates)
 
 [README](https://github.com/ws-node/Bonbons/blob/master/README.md)
+
+More themes ：
+* [Static-Typed Serialization](https://github.com/ws-node/Bonbons/wiki/Static-typed-serialization)
