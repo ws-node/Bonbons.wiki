@@ -1,4 +1,10 @@
 ### 1.0.7-beta 
+> 2017-04-20
+* [**BREAKING CHANGE**] : **Serialize** and **Deserialize** methods are removed from "bonbons", you can access same methods with  **TypedSerializer.ToObject**  and  **TypedSerializer.FromObject** .
+* [**BREAKING CHANGE**] : **@Serialization** and **@Deserialization** are rename to **@Serialize** and **@Deserialize**.
+* now **BaseController.toJSON** and **new JsonResult()** allow static-typed parsing into deepth , but the default config is close. You can open it in two methods, read it to learn more.
+
+### 1.0.7-beta 
 > 2017-04-19
 * now params, queryParams and form-object and be inject into method parameters list and access easily.
 * add [cerialize] package to use typed-static serialization for form-object and JsonResult
