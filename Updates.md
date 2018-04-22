@@ -1,3 +1,17 @@
+### 1.0.10-beta 
+> 2017-04-22
+* Response headers is availiable now.
+* Static-typed resolver now is configurable by implementing the interface "IStaticTypedResolver" and useOption when app starts.
+* X-Powered-By now is configurable.
+* Improve intellisence for TypeScript when useOptions.
+* **StringResult** - string encoding is supported.
+
+### 1.0.9-beta 
+> 2017-04-21
+* All form support decorators now can be add to route method.
+* now ES7 async/await syntax is introduced to route method and it works well.
+* Request headers is accessable now.
+
 ### 1.0.8-beta 
 > 2017-04-20
 * [**BREAKING CHANGE**] : **Serialize** and **Deserialize** methods are removed from "bonbons", you can access same methods with  **TypedSerializer.ToObject**  and  **TypedSerializer.FromObject** .
