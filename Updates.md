@@ -1,3 +1,10 @@
+### 1.0.13-beta 
+> 2018-04-24
+* [**BREAKING CHANGE**] : Rename pipe "transform" name to "process".
+* Pipe middleware is upgraded with many methods.
+* Pipe factory is now introduced.
+* Resolve the problems of pipe context in request line.
+
 ### 1.0.12-beta 
 > 2018-04-23
 * Pipe support - ES6 class-style middlewares.
