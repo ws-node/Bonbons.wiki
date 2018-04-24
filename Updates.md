@@ -3,6 +3,35 @@
 * [**BREAKING CHANGE**] : Rename pipe "transform" name to "process".
 * Pipe middleware is upgraded with many methods.
 * Pipe factory is now introduced.
+```TYPESCRIPT
+export class TokenCheck extends MiddlewarePipe {
+
+    constructor(private token: string) { super(); }
+
+    process(): void | Promise<void> {
+        const tk: string = this.context.request.headers.get("jwt-token");
+        if (!tk || tk !== (this.token || "default_token")) {
+            // this.throws("401 unauthorize");
+            this.redirect(301, "/api/error401");
+        }
+    }
+
+}
+
+export const Authorize: IPipeFactory = createPipeBundle(TokenCheck);
+
+// then use this factory
+    @Method("GET")
+    @Route("error401")
+    public page401(): string {
+        return "401 unauthorize.";
+    }
+
+    @Method("POST")
+    @Route("post/:id/details/:name", ["query", "find"])
+    @Pipes([Authorize("useful_token")])
+    public POSTIndex(......
+```
 * Resolve the problems of pipe context in request line.
 
 ### 1.0.12-beta 
