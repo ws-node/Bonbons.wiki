@@ -12,3 +12,4 @@ The core features are under development. Currently, the dependency injection sys
 
 More themes ：
 * [Static-Typed Serialization](https://github.com/ws-node/Bonbons/wiki/Static-typed-serialization)
+* [Dependency Injection](https://github.com/mogician-notes/blog/blob/master/en-US/DI_system_of_Bonbons.md)
