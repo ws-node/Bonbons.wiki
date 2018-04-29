@@ -6,6 +6,8 @@ The core features are under development. Currently, the dependency injection sys
 
 **Other features are still developing.**
 
+[**Learn more**](https://github.com/mogician-notes/blog/blob/master/en-US/about_bonbons.md)
+
 [Update logs](https://github.com/ws-node/Bonbons/wiki/Updates)
 
 [README](https://github.com/ws-node/Bonbons/blob/master/README.md)
